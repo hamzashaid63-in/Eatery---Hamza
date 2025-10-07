@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eatery</title>
+
+  <!-- css -->
+  <link rel="stylesheet" href="style.css">
+<!-- boostrp icon -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- forAnimation -->
+  <!-- Include AOS CSS & JS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+  <!-- bootstrp  css CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- icon -->
+  <!-- Add this in your <head> (once only) -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <!-- font -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+  </style>
+</head>
+
+<body>
+
+  <!-- nav -->
+  <header class="header">
+    <nav class="navbar navbar-expand-lg ">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Eatery</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav  mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Recipes</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">Services</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Catering</a></li>
+                <li><a class="dropdown-item" href="#">Birthday Party</a></li>
+                <li><a class="dropdown-item" href="#">Wedding Party</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">News</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="submit">
+            <button class="btn " type="submit">Contact Us</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+  </header>
+  <!-- headerEND -->
+  <!-- SECTION  -->
+  <section class="section">
+    <!-- slider -->
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="bg-img">
+            <div class="bg-text">
+              <div class="bg-heading">
+                <h2>Expert Chefs</h2>
+              </div>
+              <div class="bg-para">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi unde impedit, necessitatibus,
+                  soluta sit quam minima expedita atque corrupti reiciendis.</p>
+              </div>
+              <div class="bg-btn"><button>Get Started</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="bg-img2">
+            <div class="bg-text">
+              <div class="bg-heading">
+                <h2>Delecious Food</h2>
+              </div>
+              <div class="bg-para">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi unde impedit, necessitatibus,
+                  soluta sit quam minima expedita atque corrupti reiciendis.</p>
+              </div>
+              <div class="bg-btn"><button>Get Started</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- END Slider -->
+    <!-- Section 2 -->
+    <div class="container">
+      <div class="services">
+        <div class="svgs">
+        
+          <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision"
+            text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd"
+            clip-rule="evenodd" viewBox="0 0 496 511.73">
+            <path
+              d="m415.73 398.03 17.29 64.54 41.42-11.1c7.72-2.07 15.73 2.55 17.8 10.27l3.76 14.04-134.16 35.95-3.76-14.04c-2.07-7.72 2.55-15.73 10.27-17.8l41.43-11.09-17.3-64.54c-26.14 4.87-49.36 1.74-68.53-8.95-21.99-12.26-37.94-34.01-46.12-64.57L248 229.54l-20.05 68.01c-8.45 36.36-22.1 78.91-55.9 97.76-19.17 10.69-42.39 13.82-68.53 8.95l-17.3 64.54 41.43 11.09c7.72 2.07 12.34 10.08 10.27 17.8l-3.76 14.04L0 475.78l3.76-14.04c2.07-7.72 10.08-12.34 17.8-10.27l41.42 11.1 17.29-64.54c-24.99-8.84-43.6-23.14-54.88-42.04-12.87-21.53-15.87-48.29-7.66-78.94l30.24-101.28 3.83-14.29L248 214.05l196.2-52.57 3.83 14.29 17.5 65.3 11.21 43.08c5.6 26.82 5.15 52.96-6.13 71.84-11.28 18.9-29.89 33.2-54.88 42.04zM267.05 242.98c90.2 74.66 121.66 11.02 183.6-.32l-16.9-63.08-171.88 46.06 5.18 17.34zm-35.13-9.94C143.61 319.68 107.4 253.47 41.7 248.4l20.55-68.82 171.88 46.06-2.21 7.4zm94.56-104.66c-16.24 19.12-29.3 41.23-38.17 64.18l12.52-3.26c9.9-18.2 21.59-34.13 35.55-46.91 14.96-13.7.33-26.02-9.9-14.01zM279.62 37.6a3.328 3.328 0 1 1-1.89 6.38 3.334 3.334 0 0 1-2.25-4.14 3.332 3.332 0 0 1 4.14-2.24zm63.99-2.91a8.49 8.49 0 0 1 5.74 10.55c-1.33 4.5-6.06 7.07-10.55 5.74a8.49 8.49 0 0 1-5.74-10.55c1.34-4.5 6.05-7.07 10.55-5.74zm.53 59.19c3.31.99 5.21 4.47 4.22 7.79-.97 3.31-4.45 5.21-7.78 4.23-3.31-.98-5.2-4.46-4.23-7.78.99-3.32 4.47-5.22 7.79-4.24zM154.27.21a5.1 5.1 0 0 1 3.44 6.35c-.8 2.71-3.64 4.26-6.34 3.46a5.108 5.108 0 0 1-3.46-6.35c.8-2.71 3.65-4.26 6.36-3.46zm35.74 19.12c5.34 1.58 8.38 7.18 6.81 12.52-1.58 5.34-7.18 8.39-12.52 6.81-5.34-1.58-8.39-7.19-6.81-12.52 1.58-5.34 7.18-8.39 12.52-6.81zm40.73 23.52c5.26-4.09 12.17.4 12.5 10.23l8.32 149.04-4.08 1.06-20.5-144.15c-.87-6.07-2.04-11.68 3.76-16.18zm-65.48 18.54c28.24 27.61 51.68 69.3 61.37 132.75-18.15-60.37-43.72-96.82-70.26-118.32-13.57-10.99-.81-23.91 8.89-14.43zm148.75-2.1c-26.8 31.55-45.77 76.01-47.83 139.03l3.53-.92c10.27-60.63 29.15-101.17 54.19-124.1 14.96-13.7.32-26.03-9.89-14.01zm-172.15 57.95c27.01 20.73 50.08 47.17 66.49 75.82l-14.98-3.88c-17.68-22.31-37.26-40.79-59.29-53.69-20.27-11.84-6.72-29.35 7.78-18.25z" />
+          </svg>
+            <div class="svg_heading">
+              <h4>Drinks</h4>
+            </div>
+            <div class="svg_para"><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae hic maiores. Velit nisi, reprehenderit, nobis officia.</p></div>
+        </div>
+        <div class="svgs">
+          <?xml version="1.0" encoding="utf-8"?><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 122.88 93.69"
+            style="enable-background:new 0 0 122.88 93.69" xml:space="preserve">
+            <g>
+              <path
+                d="M108.91,14.52l7.42-7.65c-2.47-1.48-5.46-2.47-8.74-3.04c-3.79-0.66-7.97-0.75-12.2-0.4c-2.23,0.18-4.46,0.49-6.66,0.91 c-2.13,0.4-4.23,0.91-6.26,1.5c0.65,4.16,1.69,7.95,3.15,11.35c1.48,3.47,3.39,6.53,5.72,9.2c2.34,2.68,5.13,4.96,8.37,6.83 c3.17,1.84,6.78,3.29,10.83,4.34c0.83-1.3,1.61-2.6,2.35-3.91c0.78-1.4,1.51-2.78,2.16-4.15c1.5-3.13,2.68-6.2,3.47-9.07 c0.7-2.55,1.09-4.94,1.12-7.08l-8.97,3.8c-0.41,0.17-0.85,0.16-1.23,0.01c-0.38-0.16-0.7-0.46-0.88-0.87 c-0.13-0.3-0.16-0.62-0.1-0.92c0.06-0.29,0.19-0.57,0.4-0.8L108.91,14.52L108.91,14.52z M79.38,6.84 c-2.03,0.71-3.95,1.51-5.69,2.38c-1.83,0.91-3.48,1.89-4.89,2.93c-0.21,0.15-0.45,0.25-0.69,0.29c-0.25,0.04-0.51,0.02-0.75-0.05 l-0.01,0c-1.36-0.4-2.72-0.71-4.08-0.95c-1.37-0.24-2.74-0.4-4.11-0.51c-1.41-0.11-2.81-0.16-4.2-0.16 c-1.4-0.01-2.81,0.03-4.23,0.09h0c-1.99,0.09-3.3,0.39-4.11,0.85c-0.71,0.41-0.99,0.94-0.97,1.54c0.14,3.14,5.19,8.3,7.99,11.15 l0.37,0.38c0.27,0.28,0.42,0.63,0.46,0.99c0.03,0.37-0.06,0.74-0.27,1.05c-0.9,1.45-1.79,2.95-2.69,4.49 c-0.9,1.55-1.77,3.07-2.61,4.58c-0.83,1.49-1.66,3.03-2.49,4.6c-0.81,1.54-1.63,3.11-2.45,4.72c-0.69,1.84-1.57,3.4-2.63,4.7 c-1.07,1.31-2.33,2.35-3.77,3.13c-1.43,0.78-3.02,1.29-4.76,1.54c-1.73,0.25-3.61,0.26-5.63,0.02c-2.73-0.43-5.63-1.11-8.36-1.66 l-0.74-0.16l-0.99-0.22c-1.71-0.38-4.02-0.9-6.29-1.21c-2.25-0.3-4.45-0.4-5.99,0.06c-0.6,0.18-1.06,0.48-1.3,0.96 c-0.25,0.49-0.28,1.18-0.01,2.13c0.62,1.32,1.47,2.61,2.49,3.88c1.04,1.29,2.25,2.55,3.59,3.79c1.38,1.28,2.91,2.54,4.52,3.8 c1.6,1.25,3.31,2.5,5.05,3.76c0.18,0.13,0.32,0.29,0.43,0.47c0.11,0.17,0.18,0.37,0.21,0.56l0.01,0.06 c0.15,0.99,0.32,1.97,0.51,2.95c0.19,1,0.4,1.98,0.62,2.97c0.22,0.97,0.47,1.98,0.73,3.02c0.27,1.05,0.54,2.07,0.81,3.05 c0.48,1.75,1,3.2,1.53,4.36c0.54,1.18,1.1,2.06,1.66,2.64c0.22,0.23,0.43,0.39,0.62,0.5c0.17,0.1,0.33,0.15,0.48,0.15 c0.14,0,0.3-0.04,0.47-0.13c0.19-0.1,0.4-0.25,0.62-0.46c0.56-0.54,1.12-1.35,1.67-2.43c0.55-1.08,1.08-2.42,1.58-4.03l4.7-14.96 c0.38-1.41,0.87-2.65,1.46-3.72c0.61-1.12,1.32-2.05,2.12-2.82c0.86-0.82,1.81-1.46,2.84-1.91c1.07-0.47,2.22-0.75,3.44-0.85 c4.43-0.38,8.54-0.06,12.76,0.26l0.01,0c3.66,0.28,7.42,0.57,11.5,0.39c4.08-0.18,8.52-0.82,13.56-2.39 c0.43-0.13,0.87-0.08,1.23,0.11c0.37,0.19,0.66,0.52,0.79,0.95c0.02,0.07,0.04,0.15,0.05,0.23c0.18,1.03,0.38,2.04,0.61,3.05 c0.23,1.01,0.49,2.02,0.77,3.03c0.28,1,0.59,1.99,0.91,2.96c0.32,0.97,0.67,1.94,1.04,2.92c0.27,0.46,0.55,0.81,0.84,1.04 c0.26,0.21,0.53,0.32,0.8,0.32c0.37,0,0.81-0.16,1.33-0.48c0.54-0.34,1.16-0.86,1.84-1.57c0.81-1.38,1.56-2.82,2.23-4.29 c0.68-1.48,1.29-3.01,1.83-4.59c0.56-1.61,1.04-3.26,1.45-4.94c0.41-1.69,0.76-3.41,1.04-5.17c0.03-0.17,0.08-0.32,0.15-0.47 c0.07-0.14,0.15-0.26,0.26-0.37l0.04-0.04c1.49-1.54,2.92-3.16,4.28-4.83c1.29-1.58,2.52-3.21,3.68-4.87 c-4.06-1.15-7.71-2.68-10.94-4.61c-3.37-2.01-6.3-4.43-8.79-7.27c-2.51-2.87-4.57-6.15-6.17-9.85 C81.21,15.1,80.08,11.16,79.38,6.84L79.38,6.84z M120,7.74c-1.09,1.09-2.16,2.22-3.23,3.33l3.64-1.54 c0.08-0.04,0.17-0.08,0.27-0.11c0.09-0.03,0.19-0.05,0.29-0.06l0.01,0c0.44-0.05,0.86,0.08,1.18,0.34 c0.33,0.26,0.55,0.64,0.61,1.08c0.32,2.67,0.03,5.78-0.77,9.14c-0.83,3.46-2.2,7.19-4.02,10.98c-1.77,3.7-3.97,7.47-6.5,11.11 c-2.43,3.51-5.16,6.89-8.11,9.99c-0.29,1.76-0.64,3.47-1.06,5.14c-0.43,1.72-0.92,3.39-1.48,5.01c-0.58,1.69-1.24,3.34-1.98,4.95 c-0.74,1.61-1.56,3.17-2.45,4.68l-0.01,0.01c-0.02,0.04-0.06,0.09-0.1,0.14c-0.03,0.05-0.07,0.09-0.12,0.14l-0.02,0.02 c-1.01,1.06-1.97,1.84-2.88,2.36c-0.95,0.54-1.85,0.8-2.71,0.81c-0.94,0.01-1.79-0.26-2.55-0.79c-0.73-0.51-1.38-1.26-1.94-2.23 c-0.03-0.04-0.06-0.09-0.09-0.15c-0.03-0.05-0.05-0.11-0.07-0.16L85.9,71.9c-0.39-1.02-0.75-2.05-1.1-3.1 c-0.35-1.06-0.67-2.11-0.97-3.16c-0.23-0.82-0.45-1.66-0.65-2.51c-0.17-0.72-0.33-1.43-0.47-2.13c-4.84,1.36-9.13,1.9-13.1,2.04 c-4.07,0.14-7.79-0.14-11.42-0.42l-0.01,0c-4.09-0.31-8.07-0.62-12.26-0.26c-0.86,0.07-1.66,0.26-2.39,0.58 c-0.7,0.3-1.35,0.73-1.92,1.28c-0.58,0.56-1.11,1.26-1.56,2.11c-0.45,0.83-0.83,1.81-1.14,2.95c-1.67,4.94-3.17,10.08-4.74,15.07 c-0.58,1.85-1.22,3.42-1.89,4.71c-0.7,1.34-1.44,2.38-2.21,3.11c-0.52,0.5-1.07,0.88-1.63,1.13c-0.57,0.25-1.16,0.37-1.76,0.36 c-0.6-0.01-1.19-0.16-1.76-0.44l-0.02-0.01c-0.55-0.27-1.08-0.67-1.58-1.19c-0.76-0.79-1.49-1.9-2.17-3.34 c-0.65-1.37-1.26-3.06-1.81-5.05c-0.3-1.08-0.58-2.12-0.83-3.12c-0.26-1.01-0.51-2.05-0.75-3.11c-0.22-0.97-0.42-1.92-0.6-2.85 c-0.17-0.87-0.33-1.75-0.47-2.64c-1.64-1.19-3.25-2.39-4.8-3.6c-1.58-1.24-3.1-2.51-4.52-3.82c-1.49-1.38-2.84-2.78-3.99-4.23 c-1.16-1.45-2.13-2.95-2.85-4.51l-0.06-0.14c-0.02-0.04-0.04-0.09-0.05-0.15c-0.61-2.07-0.5-3.64,0.15-4.81 c0.65-1.18,1.83-1.94,3.33-2.38c1.95-0.58,4.52-0.51,7.06-0.19c2.52,0.32,5.01,0.88,6.84,1.29l0.85,0.19 c0.27,0.06,0.54,0.12,0.79,0.17l8.18,1.63c1.69,0.19,3.24,0.19,4.65,0c1.4-0.2,2.65-0.59,3.76-1.19c1.08-0.59,2.04-1.39,2.86-2.41 c0.83-1.03,1.52-2.28,2.07-3.77l0.04-0.1l0.05-0.12c0.79-1.56,1.61-3.13,2.46-4.73c0.83-1.57,1.69-3.15,2.58-4.76 c0.79-1.43,1.59-2.85,2.4-4.24c0.77-1.32,1.55-2.64,2.35-3.94c-1.54-1.58-3.53-3.66-5.18-5.85c-1.75-2.32-3.13-4.78-3.22-6.92 c-0.07-1.59,0.44-2.97,1.78-3.99c1.28-0.98,3.34-1.61,6.4-1.75c1.48-0.06,2.95-0.1,4.42-0.1c1.48,0.01,2.94,0.05,4.38,0.17 c1.38,0.11,2.76,0.27,4.14,0.5c1.33,0.22,2.66,0.51,3.99,0.88c3.27-2.27,7.56-4.27,12.32-5.8c4.79-1.55,10.07-2.63,15.28-3.07 c4.91-0.41,9.79-0.24,14.19,0.67c4.01,0.83,7.62,2.27,10.49,4.44c0.06,0.05,0.12,0.1,0.17,0.15c0.31,0.31,0.46,0.71,0.47,1.12 C120.46,7,120.31,7.42,120,7.74L120,7.74z M99.98,7.89l0.03,0.01c0.49,0.13,0.94,0.36,1.32,0.65c0.4,0.3,0.73,0.68,0.97,1.11 c0.24,0.42,0.4,0.89,0.47,1.38c0.06,0.46,0.04,0.95-0.08,1.43l-0.02,0.07c-0.13,0.48-0.35,0.92-0.64,1.3 c-0.3,0.39-0.66,0.71-1.07,0.95l-0.03,0.02c-0.42,0.24-0.9,0.41-1.39,0.47c-0.48,0.06-0.98,0.03-1.47-0.1 c-0.49-0.13-0.94-0.36-1.32-0.65c-0.39-0.3-0.71-0.67-0.96-1.08l-0.01-0.02c-0.24-0.42-0.4-0.89-0.47-1.38 c-0.06-0.47-0.04-0.95,0.08-1.44l0.02-0.07c0.13-0.48,0.35-0.92,0.64-1.3c0.3-0.4,0.68-0.72,1.1-0.97c0.42-0.24,0.89-0.4,1.38-0.47 c0.47-0.06,0.95-0.04,1.44,0.08L99.98,7.89L99.98,7.89z M100.63,5.49l0.07,0.02c0.8,0.22,1.53,0.59,2.15,1.07 c0.65,0.5,1.19,1.13,1.6,1.83c0.4,0.7,0.67,1.48,0.78,2.29c0.11,0.78,0.07,1.6-0.14,2.41l-0.02,0.07 c-0.22,0.81-0.59,1.55-1.08,2.18c-0.5,0.65-1.13,1.19-1.83,1.6l-0.03,0.02c-0.7,0.4-1.47,0.66-2.29,0.77 c-0.79,0.1-1.61,0.06-2.43-0.16c-0.82-0.22-1.55-0.59-2.19-1.08c-0.66-0.5-1.2-1.13-1.61-1.84c-0.4-0.7-0.67-1.48-0.78-2.29 c-0.11-0.78-0.07-1.6,0.14-2.41L93,9.88c0.22-0.8,0.59-1.53,1.07-2.15c0.5-0.65,1.13-1.2,1.83-1.6c0.7-0.4,1.48-0.67,2.29-0.78 c0.78-0.11,1.6-0.07,2.41,0.14L100.63,5.49L100.63,5.49z M100.49,6.23l-0.07-0.02c-0.71-0.19-1.43-0.22-2.12-0.13 c-0.71,0.1-1.4,0.33-2.02,0.69c-0.62,0.36-1.17,0.84-1.62,1.41c-0.43,0.55-0.75,1.2-0.95,1.91l-0.02,0.06 c-0.19,0.72-0.22,1.43-0.13,2.13c0.1,0.71,0.34,1.4,0.69,2.02c0.36,0.62,0.84,1.18,1.42,1.62c0.56,0.43,1.21,0.75,1.93,0.95 c0.72,0.19,1.45,0.23,2.14,0.14c0.72-0.1,1.41-0.33,2.03-0.69l0.05-0.03c0.6-0.35,1.14-0.82,1.57-1.39 c0.43-0.55,0.75-1.2,0.95-1.92l0.02-0.06c0.19-0.71,0.22-1.43,0.13-2.12c-0.1-0.72-0.34-1.4-0.69-2.02 c-0.36-0.62-0.84-1.17-1.41-1.61C101.84,6.75,101.2,6.42,100.49,6.23L100.49,6.23z" />
+            </g>
+          </svg>
+            <div class="svg_heading">
+              <h4>Sea Foods</h4>
+            </div>
+             <div class="svg_para"><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae hic maiores. Velit nisi, reprehenderit, nobis officia.</p></div>
+        </div>
+        <div class="svgs">
+          <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96.59 122.88">
+            <defs>
+              <style>
+                .cls-1 {
+                  fill-rule: evenodd;
+                }
+              </style>
+            </defs>
+            <title>coffee</title>
+            <path class="cls-1"
+              d="M42.65,7.68A26.83,26.83,0,0,1,46.83,0a43.57,43.57,0,0,0-1.44,10.6C45.54,17.07,48.57,20.05,53,28c6.4,11.52,3.3,22.66-5.21,31.85C50.85,49.59,52.29,43,50,35.47a34,34,0,0,0-2.74-6.22c-2.86-5.21-6-9.51-5.69-15.8a20.81,20.81,0,0,1,1.13-5.77ZM10.89,54.6a2.43,2.43,0,0,1,.54-1.06c1.57-2.46,5.24-4.54,10.36-6A73.09,73.09,0,0,1,36.34,45,26.9,26.9,0,0,1,36,49.35a65.37,65.37,0,0,0-12.66,2.24c-4.17,1.22-7,2.63-7.69,4l-.15.92c.28,1.52,3.22,3.1,7.84,4.45a82.84,82.84,0,0,0,22.28,2.68A82.89,82.89,0,0,0,67.85,61c4.63-1.35,7.58-2.94,7.85-4.46l-.09-.74c-.56-1.44-3.42-2.91-7.76-4.18a60.51,60.51,0,0,0-7.74-1.65,28,28,0,0,0,1.2-4.18,63.87,63.87,0,0,1,8,1.74c5.48,1.61,9.31,3.87,10.67,6.56a2.41,2.41,0,0,1,.33.83,4.7,4.7,0,0,1,.22,1.39c0,.12,0,.23,0,.34.18,1.71.3,3.39.38,5,5-1.58,8.79-1,11.46.93a10.42,10.42,0,0,1,4.14,7.65,17.1,17.1,0,0,1-1.86,9.27c-3.09,6.2-9.92,11.7-20.42,11.72-.37.66-.76,1.3-1.16,1.92a44.38,44.38,0,0,1,11.74,4.64c3.94,2.42,6.17,5.35,6.17,8.64,0,5-5.46,9.35-14.29,12.22-8,2.62-19.06,4.24-31.2,4.24s-23.19-1.62-31.21-4.24C5.46,115.77,0,111.46,0,106.42c0-3.29,2.23-6.22,6.17-8.64a44.62,44.62,0,0,1,12.06-4.72,53,53,0,0,1-7.1-17.67A50.69,50.69,0,0,1,10,65.22a55.22,55.22,0,0,1,.58-8.75v-.19a4.89,4.89,0,0,1,.31-1.68Zm4,7.55c0,1-.07,2-.06,3a47.1,47.1,0,0,0,1,9.22c2.76,12.66,8.86,21.3,16.2,26a25,25,0,0,0,27.63-.13c7.2-4.69,13.11-13.28,15.65-25.76a47.39,47.39,0,0,0,.88-8.81v-.35a1.22,1.22,0,0,1,0-.27c0-.91,0-1.84-.06-2.78a29.17,29.17,0,0,1-6.79,2.82A88.4,88.4,0,0,1,45.57,68a88.53,88.53,0,0,1-23.78-2.9,28.94,28.94,0,0,1-6.93-2.91ZM81,66.74A49.81,49.81,0,0,1,80,75.41a57.12,57.12,0,0,1-3.33,10.88c7-.75,11.53-4.62,13.68-8.93a12.39,12.39,0,0,0,1.38-6.66,5.7,5.7,0,0,0-2.14-4.2c-1.73-1.23-4.58-1.4-8.64.24ZM70,97.33a35.47,35.47,0,0,1-7.74,6.91,29.83,29.83,0,0,1-32.82.16,35.43,35.43,0,0,1-8.12-7.15,43.56,43.56,0,0,0-12.65,4.64c-2.46,1.51-3.85,3.06-3.85,4.53,0,2.71,4.18,5.44,11,7.64,7.56,2.47,18.07,4,29.72,4s22.15-1.52,29.71-4c6.77-2.2,11-4.93,11-7.64,0-1.47-1.39-3-3.85-4.53A42.93,42.93,0,0,0,70,97.33Zm-32-82.06c-1.06,7-.13,9.16,2.17,12.45,2.55,3.64,4.7,6.48,5.33,10.05.88,5-1.41,10.36-4.45,14.22,4.76-23.42-13.36-17.91-3.05-36.72Z" />
+          </svg>
+            <div class="svg_heading">
+              <h4>Cup Coffees</h4>
+            </div>
+              <div class="svg_para"><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae hic maiores. Velit nisi, reprehenderit, nobis officia.</p></div>
+        </div>
+        <div class="svgs">
+          <?xml version="1.0" encoding="utf-8"?><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 122.88 100"
+            style="enable-background:new 0 0 122.88 100" xml:space="preserve">
+            <g>
+              <path
+                d="M121.13,36.03c0,0.09-0.01,0.18-0.02,0.27c-0.56,13.42-3.68,25.14-10.11,34.66c-6.49,9.61-16.29,16.92-30.16,21.41 c-0.04,0.01-0.08,0.02-0.11,0.03v6.66c0,0.51-0.42,0.94-0.94,0.94l-41.21,0c-0.66,0-1.2-0.54-1.2-1.2v-6.44 c-0.13-0.05-0.25-0.11-0.37-0.18C24.29,86.16,15.32,78.25,9.38,68.78C3.41,59.28,0.53,48.27,0,36.12c-0.05-1.21,0.89-2.24,2.1-2.29 c0.03,0,0.06,0,0.09,0c0,0,1.23,0,3.44,0c-0.44-0.48-0.8-1.02-1.08-1.63l1.2-0.31c-1.32-1.52-2.58-3.08-3.09-5.09l1.22-0.33 c-1.07-1.83-1.85-3.56-2.03-5.09l1.35,0.19c-0.98-2.38-1.53-4.51-1.48-6.3l1.37,0.38l0,0c-0.86-2.08-1.13-4.44-1.04-6.64 c1.96,0.65,3.9,1.66,5.82,3.27l0.18-1.38c1.48,0.5,3.3,1.77,5.36,3.57l0.25-1.31c1.43,0.87,2.79,2.09,4.07,3.73l0.71-0.99 c1.28,1,2.5,2.56,3.68,4.7l0.75-1.04c1.01,1.18,1.75,2.78,2.08,4.97l0.96-0.66c0.36,0.75,0.6,1.74,0.66,3.08 c0.44-0.6,0.96-1.17,1.56-1.69c1.41-1.46,3.8-2.35,7.1-2.71l-2.41-0.98c-0.43-0.28-0.24-0.44,0.45-0.51 c3.1-0.12,5.82,0.03,7.86,0.64c-0.03-1.73-0.76-3.46-1.61-5.19l2.22-1.45l0.74,0.52l0,0c0.59,2.59,1.16,4.99,1.64,6.3 c1.45-0.07,2.39-0.46,3.37-0.82c1.21-0.44,2.22-1.02,3.1-1.68c0.67-0.44,1.05-0.24,1,0.9c-0.2,1.06-0.75,1.87-1.58,2.48 c1.4-0.06,2.69,0.08,3.87,0.43c1.81,0.54,3.32,1.59,4.48,3.19c0.36,0.5,0.68,1.05,0.97,1.65c0.08,0.16,0.15,0.33,0.22,0.5 c-0.93-8.24,2.91-17.26,12.2-23.24c2.46-1.58,5.03-3.13,7.3-5.31c0.23,2.52,0.02,4.54-0.86,5.83c2.09,0.88,3.13,0.41,4.93-0.39 c0.11,1.87,0.55,3.92-0.31,5.43c1.72-0.26,2.98-0.32,4.4-1.44c0.49,2.22-0.03,4.25-0.65,6.11c2.22,0.05,4.02,0.43,5.36,1.02 c-0.15-1.11-0.17-2.27-0.05-3.33c1.54,1.09,3.34,2.25,5.31,2.32c-0.51-1.83-0.9-3.82-0.31-5.94c1.32,1.16,2.54,1.29,4.18,1.63 c-0.75-1.51-0.22-3.46-0.02-5.26c1.7,0.87,2.68,1.38,4.75,0.64c-0.78-1.28-0.89-3.25-0.53-5.68c2.08,2.23,4.49,3.86,6.78,5.52 c5.82,4.21,10.05,9.59,10.77,17.01c0.38,3.93-0.44,7.76-2.2,11.17l0.04,0C120.63,34.63,121.13,35.46,121.13,36.03L121.13,36.03z M60.67,33.42l0.02,0.24l-1.32,0c-0.09-1.06-0.28-2.15-0.59-3.28h0c-0.19-0.64-0.41-1.22-0.67-1.76c-0.25-0.54-0.53-1.02-0.84-1.45 c-0.98-1.36-2.25-2.24-3.79-2.7c-1.32-0.39-2.84-0.48-4.52-0.3l0,0c1.89,0.56,3.26,1.7,3.75,3.88c0.04,1.1-0.12,1.53-0.58,0.9 c-2.42-1.92-4.7-2.87-6.76-2.35c0.7,1.66,2.07,2.96,3.57,4.19c-2.7,0.04-5.1-1.17-7.28-3.25c-2.44,1.2-5.99,0.87-7.33,2.74 c-0.78,0.96-0.93,0.47-0.72-0.84c0.57-2.09,1.54-3.44,2.96-3.96c-2.34,0.09-3.88-0.23-4.76-0.88c-1.19,0.4-2.12,0.93-2.76,1.61 c-0.02,0.01-0.03,0.03-0.05,0.04c-0.83,0.72-1.49,1.55-1.99,2.45l0.68-0.22c0,1.31-0.67,3.09-1.66,5.09l1.23,0.17l-0.05,0.09 l33.61,0C60.77,33.69,60.72,33.55,60.67,33.42L60.67,33.42z M64.59,33.85l6.29,0.09l-1.79-5.62c3.27-2.07,5.68-5.46,7.29-10.06 c-2.38,3.28-5.01,6-7.57,6.67c-3.43-25.25-1.9,5.77-1.02,8.77c-2.1-1.43-3.93-3.41-5.48-5.95C62.69,29.99,63.36,32.07,64.59,33.85 L64.59,33.85z M72.03,33.96l3.4,0.05c1.76-2.36,2.86-5.11,3.59-8.09C77.05,28.93,74.75,31.63,72.03,33.96L72.03,33.96z M100.35,34.35l2.13,0.03c-2.46-4.33-7.45-6.17-10.99-9.74c-0.39-0.4-0.77-0.8-1.13-1.23c-0.18,0.05-0.36,0.11-0.55,0.16 c-2.04,0.56,2.51,3.71,7.43,7.9C98.36,32.42,99.43,33.37,100.35,34.35L100.35,34.35z M107.26,34.44l3.37,0.05 c-2.68-2.48-4.9-5.34-6.73-8.52C104.48,29.08,105.48,31.97,107.26,34.44L107.26,34.44z M111.21,34.5l6.08,0.08 c1.37-1.69,2.16-3.73,2.66-5.96c-1.64,2.37-3.5,4.19-5.61,5.46c1.01-2.85,4.12-32.76-0.52-8.53c-2.45-0.78-4.84-3.55-6.97-6.84 c1.32,4.54,3.47,7.93,6.52,10.11L111.21,34.5L111.21,34.5z M81.05,2.42c3.1-1.41,6.54-2.2,10.17-2.2c4.31,0,8.36,1.11,11.88,3.07 c0,0.37,0.01,0.73,0.04,1.07c0.01,0.16,0.03,0.33,0.05,0.48c-0.39-0.13-0.79-0.33-1.28-0.58l0,0l0-0.01l-0.02-0.01 c-0.95-0.49-2.12-0.11-2.61,0.85c-0.12,0.24-0.19,0.5-0.21,0.75C99.05,6.12,99,6.45,98.95,6.79c-0.09,0.59-0.17,1.19-0.22,1.78 c-0.21-0.12-0.4-0.25-0.6-0.42c-0.8-0.71-2.03-0.63-2.74,0.17c-0.23,0.27-0.38,0.58-0.45,0.9c-0.32,1.22-0.38,2.4-0.29,3.53 c-0.59-0.33-1.16-0.72-1.7-1.1c-0.87-0.62-2.08-0.41-2.69,0.46c-0.19,0.28-0.31,0.58-0.34,0.9l-0.01,0 c-0.04,0.3-0.06,0.62-0.07,0.93c-0.26-0.05-0.54-0.1-0.81-0.14c0.06-0.3,0.12-0.6,0.16-0.91c0.18-1.23,0.19-2.52-0.11-3.88l-0.01,0 c-0.06-0.28-0.18-0.54-0.37-0.78C88.05,7.38,86.84,7.24,86,7.9c-0.24,0.19-0.49,0.34-0.75,0.46c-0.01-0.65-0.07-1.3-0.13-1.95 c-0.03-0.31-0.06-0.61-0.08-0.99c0-0.26-0.05-0.52-0.16-0.77c-0.43-0.98-1.58-1.42-2.56-0.99l-0.02,0.01l0,0l-0.01,0 c-0.56,0.25-1.01,0.45-1.46,0.56c0.04-0.2,0.07-0.39,0.1-0.6C81,3.25,81.03,2.84,81.05,2.42L81.05,2.42z M16.65,33.82h1.38 c-0.94-1.24-1.86-2.49-2.76-3.75c-3.17-4.44-6.03-8.94-8.63-13.73c-0.77-1.42-1.51-2.85-2.22-4.3c-0.1,0.82,1.87,5.12,3.33,7.85 C10.37,24.76,13.43,29.35,16.65,33.82L16.65,33.82L16.65,33.82z M98.31,51.61c0.26-0.87,1.17-1.37,2.04-1.12 c0.87,0.26,1.37,1.17,1.12,2.04c-0.68,2.31-1.5,4.62-2.46,6.89c-0.95,2.24-2.02,4.42-3.2,6.5c-0.45,0.79-1.45,1.07-2.24,0.62 c-0.79-0.45-1.07-1.45-0.62-2.24c1.13-1.98,2.15-4.04,3.03-6.15C96.88,56.02,97.66,53.83,98.31,51.61L98.31,51.61L98.31,51.61 L98.31,51.61z M90.88,67.63c0.51-0.76,1.53-0.96,2.28-0.45c0.76,0.51,0.96,1.53,0.45,2.28c-0.84,1.25-1.72,2.44-2.63,3.57 c-0.9,1.12-1.85,2.18-2.83,3.18c-0.64,0.65-1.68,0.66-2.33,0.02c-0.65-0.64-0.66-1.68-0.02-2.33c0.9-0.92,1.78-1.9,2.61-2.94 C89.28,69.9,90.1,68.78,90.88,67.63L90.88,67.63L90.88,67.63L90.88,67.63z M13.09,66.45c5.46,8.7,13.75,16.02,25.51,21.63h41.24 c12.68-4.17,21.62-10.85,27.51-19.58c5.61-8.32,8.51-18.54,9.26-30.27H4.52C5.25,48.72,7.93,58.23,13.09,66.45L13.09,66.45 L13.09,66.45z" />
+            </g>
+          </svg>
+            <div class="svg_heading"><h4>Fresh Salad</h4></div>
+              <div class="svg_para"><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quae hic maiores. Velit nisi, reprehenderit, nobis officia.</p></div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </section>
+   <hr class="sectionFirst_End">
+  <!-- SECTION END -->
+   <section class="second_section">
+    <div class="continer">
+      <div class="Secsection_heading">
+        <h2>Special Dishes</h2>
+        <h1 class="back_text">Dishes</h1>
+          </div>
+        <div class="dishes">
+           <div class="special-slider">
+      <!-- Buttons -->
+      <button class="slider-btn btn-prev"><i class="bi bi-chevron-left"></i></button>
+
+      <!-- Slider Track -->
+      <div class="slider-track" id="sliderTrack">
+        <div class="slider-item" style="background-image:url('./images/dishes_1.jpg');">
+          <div class="slider-price">$10.00</div>
+        </div>
+        <div class="slider-item" style="background-image:url('./images/dishes_2.jpg');">
+          <div class="slider-price">$11.50</div>
+        </div>
+        <div class="slider-item" style="background-image:url('./images/dishes_3.jpg');">
+          <div class="slider-price">$12.00</div>
+        </div>
+        <div class="slider-item" style="background-image:url('./images/dishes_4.jpg');">
+          <div class="slider-price">$13.50</div>
+        </div>
+      </div>
+
+      <button class="slider-btn btn-next"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </div>
+           
+
+      </div>
+    </div>
+   </section>
+   <!-- SectionEND -->
+    <!-- section -->
+<section class="third_section">
+  <div class="Secsection_heading">
+    <hr class="sectionFirst_End">
+        <h2>Our Menu</h2>
+        <h1 class="back_text  back_text2">Menu</h1>
+          </div>
+          <div class="continer menu_container">
+            <div class="menu_info">
+           <div class="menu_firt">
+            <div class="menu_text1">
+              <div class="menu_heading">
+              <h2>  Grilled Caesar salad, shaved reggiano</h2>
+              </div>
+              <div class="menu_para">
+             <p>  Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p> 
+              </div>
+              <div class="meny_price">$12.00</div>
+            </div>
+            <div class="menu_images">
+              <img src="./images/dishes_4.jpg" alt="">
+            </div>
+           </div>
+           <div class="menu_second">
+            <div class="menu_text1">
+              <div class="menu_heading"><h2>Bacon wrapped wild gulf prawns </h2></div>
+              <div class="menu_para">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p></div>
+              <div class="meny_price">$18.00</div>
+            </div>
+             <div class="menu_images">
+              <img src="./images/dishes_3.jpg" alt="">
+            </div>
+           </div>
+           </div>
+           <div class="menu_info2">
+           <div class="menu_third">
+            <div class="menu_images">
+              <img src="./images/dishes_1.jpg" alt="">
+            </div>
+            <div class="menu_text1">
+              <div class="menu_heading"><h2>Spicy Calamari and beans</h2></div>
+              <div class="menu_para"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p> </div>
+              <div class="meny_price">$12.00</div>
+            </div>
+             
+            </div>
+            <div class="menu_four">
+            <div class="menu_images">
+              <img src="./images/dishes_2.jpg" alt="">
+            </div>
+            <div class="menu_text1">
+              <div class="menu_heading"><h2>Seared ahi tuna fillet*, honey-ginger sauce</h2></div>
+              <div class="menu_para"> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p></div>
+              <div class="meny_price">$16.00</div>
+            </div>
+
+           </div>
+           </div>
+            
+           
+              </div>
+          </div>
+</section>
+<!-- SEctionEnd -->
+ <section class="four_section">
+   <div class="Secsection_heading">
+       <hr class="sectionFirst_End">
+        <h2>Chef</h2>
+        <h1 class="back_text">Our Chef</h1>
+          </div>
+          <div class="continer chef_continer">
+            <div class="All_chefInfo">
+              <div class="first-chef">
+                <div class="chef_text">
+                  <div class="chef_para">
+                  <p>“ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor, obcaecati? Quis eum minus, sequi atque quisquam ducimus aliquam veritatis nobis cum iusto neque enim explicabo maxime natus doloribus, fuga sunt. ”</p>
+                </div>
+                <div class="chef_info">
+                   <div class="chef-img">
+                    <img src="./images/person_1.jpg" alt="">
+                   </div>
+                   <div class="chef-impinf">
+                   <div class="chef-name">Mellisa Howard</div>
+                   <div class="chef_moreInfo"> <span>CEO</span>,<span>XYZ Company</span></div>
+                   </div>
+                </div>
+                </div>
+              </div>
+              <div class="second_chef">
+                 <div class="chef_text">
+                  <div class="chef_para">
+                  <p>“ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor, obcaecati? Quis eum minus, sequi atque quisquam ducimus aliquam veritatis nobis cum iusto neque enim explicabo maxime natus doloribus, fuga sunt. ”</p>
+                </div>
+                <div class="chef_info">
+                   <div class="chef-img">
+                    <img src="./images/person_2.jpg" alt="">
+                   </div>
+                     <div class="chef-impinf">
+                   <div class="chef-name">Charles White</div>
+                   <div class="chef_moreInfo">
+                    <span>CEO</span>,<span>XYZ Company</span>
+                    </div>
+                   </div>
+                </div>
+                </div>
+              </div>
+              <div class="third_chef">
+                 <div class="chef_text">
+                  <div class="chef_para">
+                  <p>“ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor, obcaecati? Quis eum minus, sequi atque quisquam ducimus aliquam veritatis nobis cum iusto neque enim explicabo maxime natus doloribus, fuga sunt. ”</p>
+                </div>
+                <div class="chef_info">
+                   <div class="chef-img">
+                    <img src="./images/person_3.jpg" alt="">
+                   </div>
+                   <div class="chef-impinf">
+                   <div class="chef-name">Charles White</div>
+                   <div class="chef_moreInfo"> <span>CEO</span>,<span>XYZ Company</span></div>
+                   </div>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+ </section>
+ <!-- sectioon END -->
+  <!-- SECTion  -->
+   <section class="five_section">
+      <div class="Secsection_heading">
+       <hr class="sectionFirst_End">
+        <h2>Blog</h2>
+        <h1 class="back_text">Our Blog</h1>
+          </div>
+          <div class="continer blog_continer">
+            <div class="bloginf">
+              <div class="blog_image">
+                <img src="./images/dishes_1.jpg" alt="">
+              </div>
+              <div class="Blog_text">
+                <div class="blog_heading"><h2> How to cook beef steak with sauce</h2></div>
+                <div class="blog_time">
+                  <div class="blog-icon"><i class="bi bi-calendar-event"></i></div>
+                  <div class="date">
+                    <span>April 22</span>,
+                    <span>2018</span>
+                  </div>
+                </div>
+                <div class="blog_para"> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p></div>
+                <div class="blog_btn"><button class="blog_button">Read more</button></div>
+              </div>
+            </div>
+            <div class="bloginf2">
+              <div class="blog_image">
+                <img src="./images/dishes_2.jpg" alt="">
+              </div>
+              <div class="Blog_text">
+                <div class="blog_heading"><h2> How to cook beef steak with sauce </h2></div>
+                <div class="blog_time">
+                  <div class="blog-icon"><i class="bi bi-calendar-event"></i></div>
+                  <div class="date">
+                    <span>April 22</span>,
+                    <span>2018</span>
+                  </div>
+                </div>
+                <div class="blog_para"> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto illo delectus...</p></div>
+                <div class="blog_btn"><button class="blog_button">Read more</button></div>
+              </div>
+            </div>
+          </div>
+   </section>
+  <!-- footer -->
+  <footer class="footer">
+    <!-- First part -->
+    <div class="container">
+      <div class="firstPart">
+        <div class="footer_heading">
+          <h6>About Us</h6>
+        </div>
+        <div class="footer_para">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus et dolor blanditiis consequuntur ex
+            voluptates perspiciatis omnis unde minima expedita.</p>
+        </div>
+        <div class="footer_icon">
+          <div class="soical_icons">
+            <div class="icon"><ion-icon name="logo-twitter"></ion-icon></div>
+            <div class="icon"><ion-icon name="logo-facebook"></ion-icon></div>
+            <div class="icon"><ion-icon name="logo-linkedin"></ion-icon></div>
+            <div class="icon"><ion-icon name="logo-instagram"></ion-icon></div>
+          </div>
+        </div>
+      </div>
+      <div class="secondPart">
+        <div class="footer_heading">
+          <h6>Opening Hours</h6>
+        </div>
+        <div class="time_heading">
+          <h6><span>Sunday</span>-<span>Thursday</span></h6>
+        </div>
+        <div class="time"><span>5AM</span>-<span>10PM</span></div>
+
+
+        <div class="footer_heading">
+          <h6>Contact Info</h6>
+        </div>
+        <div class="address_heading">Address:</div>
+        <div class="address_para">
+          <p>34 Street Name, City Name Here, United States</p>
+        </div>
+        <div class="address_heading">Telephone:</div>
+        <div class="address_para">
+          <p>+1 242 4942 290</p>
+        </div>
+        <div class="address_heading">Email:</div>
+        <div class="address_para">
+          <p>info@yourdomain.com</p>
+        </div>
+      </div>
+      <div class="thirdPart">
+        <div class="footer_heading">
+          <h6>Quick Links</h6>
+        </div>
+        <div class="footer_links">
+          <ul class="footer_list">
+            <li class="footer_link"><a href="#">About</a></li>
+            <li class="footer_link"> <a href="#">Terms of Use</a></li>
+            <li class="footer_link"> <a href="#">Disclaimers</a></li>
+            <li class="footer_link"> <a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+
+  <!-- cdn of bosstrp  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+
+  <script>
+     const track = document.getElementById('sliderTrack');
+    const slides = document.querySelectorAll('.slider-item');
+    const prevBtn = document.querySelector('.btn-prev');
+    const nextBtn = document.querySelector('.btn-next');
+    let index = 0;
+
+    function updateSlider() {
+      const screenWidth = window.innerWidth;
+      const visibleSlides = screenWidth <= 760 ? 1 : 2;
+      const slideWidth = slides[0].offsetWidth + 20;
+      const totalSlides = slides.length;
+
+      if (index >= totalSlides) index = 0;
+      if (index < 0) index = totalSlides - visibleSlides;
+
+      track.style.transform = `translateX(-${index * slideWidth}px)`;
+    }
+
+    nextBtn.addEventListener('click', () => {
+      index++;
+      updateSlider();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      index--;
+      updateSlider();
+    });
+
+    window.addEventListener('resize', updateSlider);
+    updateSlider();
+  </script>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
