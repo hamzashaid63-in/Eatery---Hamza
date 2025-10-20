@@ -8,7 +8,7 @@
 }
 .navbar-toggler-icon{
     background-color: white;
-    border-radius: 7px;
+    border-radius: 0px;
 }
 .navbar-brand{
         font-family: "Open Sans", sans-serif!important;
@@ -83,6 +83,12 @@ rgb(255, 255, 255)!important;
     top: 15rem!important;
     left: 3rem!important;
     text-align: center!important;
+}
+
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+ box-shadow: none!important; 
 }
 
 .navbar-brand{
@@ -914,7 +920,15 @@ background-color: white;
 
 
 
-
+.carousel-control-next-icon, .carousel-control-prev-icon {
+    display: inline-block;
+    width: 1rem!important;
+    height: 1rem!important;
+    border: 1px solid black;
+    padding: 12px;
+    background-color: black;
+    border-radius: 50%;
+}
 
 
 
